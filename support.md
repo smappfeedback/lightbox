@@ -17,9 +17,6 @@ Yes. Sounds and music keep playing in the background and fade out gently when th
 **How loud can the sounds go?**
 A gentle volume limit is on by default. You can turn it off in Sounds, but please keep any device well away from a sleeping baby’s head.
 
-**How does the sunrise wake-up work?**
-Keep Light Box open beside your bed, plugged in. The screen slowly brightens before your wake-up time. For important alarms, also set an alarm in the Clock app.
-
 **How do I restore Light Box Plus on a new phone?**
 Open the Light Box Plus screen (More › Light Box Plus) and tap **Restore**.
 
