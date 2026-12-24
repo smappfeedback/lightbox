@@ -6,7 +6,7 @@ title: Light Box – Privacy Policy
 
 *Last updated: 24 December 2026*
 
-Light Box is a night light, lullaby and sleep sounds app for iPhone and iPad, made by Aaditya Garg (“we”). This policy explains what happens to your information when you use it.
+Light Box is a night light, lullaby and sleep sounds app for iPhone and iPad, made by me, Aaditya Garg, an independent developer in London. This policy explains what happens to your information when you use it.
 
 ## The short version
 
@@ -20,7 +20,7 @@ Light Box is a night light, lullaby and sleep sounds app for iPhone and iPad, ma
 
 ## Anonymous usage counts (optional)
 
-From version 2.0.1, Light Box can send simple counts of how the app is used, such as “a lullaby played”, “a timer finished” or “the Plus screen was shown”, along with the app version, the country or region set on the device and whether Plus is active. This helps us see which features help and where people get stuck.
+From version 2.0.1, Light Box can send simple counts of how the app is used, such as “a lullaby played”, “a timer finished” or “the Plus screen was shown”, along with the app version, the country or region set on the device and whether Plus is active. This helps me see which features help and where people get stuck.
 
 - The counts carry a random number created on your device, scrambled (hashed) before it is sent, instead of anything that identifies you. No name, email, Apple Account, advertising identifier or precise location is sent.
 - The counts are processed by TelemetryDeck GmbH (Germany), a privacy-focused analytics service, and are never used for advertising or combined with data from other companies.
@@ -28,15 +28,15 @@ From version 2.0.1, Light Box can send simple counts of how the app is used, suc
 
 ## Purchases
 
-Light Box Plus is sold through Apple’s App Store. Payments, subscriptions and refunds are handled entirely by Apple. We never see your name, card details or Apple Account. To manage or cancel a subscription, go to **Settings › your name › Subscriptions** on your device.
+Light Box Plus is sold through Apple’s App Store. Payments, subscriptions and refunds are handled entirely by Apple. I never see your name, card details or Apple Account. To manage or cancel a subscription, go to **Settings › your name › Subscriptions** on your device.
 
 ## Third parties
 
-Light Box contains no advertising or tracking code. The only outside service it uses is TelemetryDeck, for the optional anonymous counts described above. We do not sell or share any information.
+Light Box contains no advertising or tracking code. The only outside service it uses is TelemetryDeck, for the optional anonymous counts described above. I do not sell or share any information.
 
 ## Children
 
-Light Box is designed to be used by parents and carers, including around babies and young children. Because we collect no personal data, we collect no data from children.
+Light Box is designed to be used by parents and carers, including around babies and young children. Because I collect no personal data, I collect no data from children.
 
 ## Health
 
@@ -44,7 +44,7 @@ Light Box is a lighting and sound app. It does not diagnose, treat or prevent an
 
 ## Changes
 
-If this policy changes, we will update this page and the date at the top.
+If this policy changes, I will update this page and the date at the top.
 
 ## Contact
 
