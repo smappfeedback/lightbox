@@ -4,7 +4,7 @@ title: Light Box – Support
 
 # Light Box: Support
 
-Need help with Light Box? Email **[smappfeedback@gmail.com](mailto:smappfeedback@gmail.com)** and we’ll reply as soon as we can, usually within two working days.
+Need help with Light Box? Email **[smappfeedback@gmail.com](mailto:smappfeedback@gmail.com)** and I’ll reply as soon as I can, usually within two working days. I make Light Box on my own, so I read every email myself.
 
 ## Common questions
 
