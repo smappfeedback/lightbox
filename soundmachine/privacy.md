@@ -19,7 +19,7 @@ Sound Machine is a sleep sounds app for iPhone and iPad, made by me, Aaditya Gar
 
 ## Anonymous usage counts (optional)
 
-From version 2.0, Sound Machine can send simple counts of how the app is used, such as “a sound played”, “a timer finished” or “the Plus screen was shown”, along with the app version, the country or region set on the device and whether Plus is active. This helps me see which features help and where people get stuck.
+From version 2.0, Sound Machine can send simple counts of how the app is used, such as “a sound played”, “a timer finished” or “the Plus screen was shown”, how long sounds played, how many sounds were mixed and whether it was evening, late at night or daytime (in rough blocks, never exact times), along with the app version, the country or region set on the device and whether Plus is active. This helps me see which features help and where people get stuck.
 
 - The counts carry a random number created on your device, scrambled (hashed) before it is sent, instead of anything that identifies you. No name, email, Apple Account, advertising identifier or precise location is sent.
 - The counts are processed by TelemetryDeck GmbH (Germany), a privacy-focused analytics service, and are never used for advertising or combined with data from other companies.
