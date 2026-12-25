@@ -1,0 +1,54 @@
+---
+title: Sound Machine – Privacy Policy
+---
+
+# Sound Machine: Privacy Policy
+
+*Last updated: 25 December 2026*
+
+Sound Machine is a sleep sounds app for iPhone and iPad, made by me, Aaditya Garg, an independent developer in London. This policy explains what happens to your information when you use it.
+
+## The short version
+
+**Sound Machine does not collect any personal data.** There is no account, no advertising and no tracking. Your mixes and settings stay on your device. If you leave the optional “Share anonymous usage stats” setting on, the app sends simple anonymous counts (see below).
+
+## What stays on your device
+
+- **Your saved mixes, volumes and settings** are stored only on your device.
+- **Widgets, Control Center and Siri.** If you use them, they only start or stop sounds on your device. Nothing is sent anywhere.
+
+## Anonymous usage counts (optional)
+
+From version 2.0, Sound Machine can send simple counts of how the app is used, such as “a sound played”, “a timer finished” or “the Plus screen was shown”, along with the app version, the country or region set on the device and whether Plus is active. This helps me see which features help and where people get stuck.
+
+- The counts carry a random number created on your device, scrambled (hashed) before it is sent, instead of anything that identifies you. No name, email, Apple Account, advertising identifier or precise location is sent.
+- The counts are processed by TelemetryDeck GmbH (Germany), a privacy-focused analytics service, and are never used for advertising or combined with data from other companies.
+- You can turn this off at any time in **More › Share anonymous usage stats**. When it is off, nothing is sent.
+
+## Support emails
+
+If you email me from the app, the email includes basic details to help fix problems: app version, iPhone model, iOS version, language, free space and recent problems the app noticed. You can see and delete these lines before sending.
+
+## Purchases
+
+Sound Machine Plus is sold through Apple’s App Store. Payments, subscriptions and refunds are handled entirely by Apple. I never see your name, card details or Apple Account. To manage or cancel a subscription, go to **Settings › your name › Subscriptions** on your device.
+
+## Third parties
+
+Sound Machine contains no advertising or tracking code. The only outside service it uses is TelemetryDeck, for the optional anonymous counts described above. I do not sell or share any information.
+
+## Children
+
+Sound Machine is suitable for all ages. Because I collect no personal data, I collect no data from children.
+
+## Health
+
+Sound Machine is a sound app. It does not diagnose, treat or prevent any medical condition, including tinnitus or insomnia.
+
+## Changes
+
+If this policy changes, I will update this page and the date at the top.
+
+## Contact
+
+Questions about privacy? Email **[smappfeedback@gmail.com](mailto:smappfeedback@gmail.com)**.
