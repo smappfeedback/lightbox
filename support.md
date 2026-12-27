@@ -12,7 +12,10 @@ Need help with Light Box? Email **[smappfeedback@gmail.com](mailto:smappfeedback
 Tap the light to show the controls. Swipe up or down anywhere on the light to change brightness, and sideways to move between lights.
 
 **Will the sound keep playing if I lock my phone?**
-Yes. Sounds and music keep playing in the background and fade out gently when the timer ends. For the light to stay on, keep Light Box open on screen and your phone plugged in.
+Yes. Sounds and music keep playing and fade out gently when the timer ends. You can pause and play them from the lock screen. For the light to stay on, keep Light Box open on screen and your phone plugged in.
+
+**Can I listen to my own music or a podcast with the light on?**
+Yes. The light never interrupts other apps. If you start a sound in Light Box, it takes over from what was playing, like any music app.
 
 **How loud can the sounds go?**
 A gentle volume limit is on by default. You can turn it off in Sounds, but please keep any device well away from a sleeping baby’s head.
