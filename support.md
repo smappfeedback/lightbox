@@ -17,6 +17,9 @@ Yes. Sounds and music keep playing and fade out gently when the timer ends. You 
 **Can I listen to my own music or a podcast with the light on?**
 Yes. The light never interrupts other apps. If you start a sound in Light Box, it takes over from what was playing, like any music app.
 
+**Can I use Siri?**
+Yes. Say “Hey Siri, Light Box night light” or “Hey Siri, Light Box lullaby”. If Siri says Light Box hasn’t added support for that, open the Shortcuts app, find Light Box and switch Siri on.
+
 **How loud can the sounds go?**
 A gentle volume limit is on by default. You can turn it off in Sounds, but please keep any device well away from a sleeping baby’s head.
 
