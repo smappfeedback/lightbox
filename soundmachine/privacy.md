@@ -4,7 +4,7 @@ title: Sound Machine – Privacy Policy
 
 # Sound Machine: Privacy Policy
 
-*Last updated: 25 December 2026*
+*Last updated: 31 December 2026*
 
 Sound Machine is a sleep sounds app for iPhone and iPad, made by me, Aaditya Garg, an independent developer in London. This policy explains what happens to your information when you use it.
 
@@ -16,6 +16,17 @@ Sound Machine is a sleep sounds app for iPhone and iPad, made by me, Aaditya Gar
 
 - **Your saved mixes, volumes and settings** are stored only on your device.
 - **Widgets, Control Center and Siri.** If you use them, they only start or stop sounds on your device. Nothing is sent anywhere.
+
+## Podcasts, books and radio
+
+From version 2.0.2, you can listen to a podcast, a classic book or a radio station inside Sound Machine. To do this, the app fetches them directly from where they are published, just as a podcast or radio app would:
+
+- **Podcast search** uses Apple's public podcast directory (the iTunes Search API). What you type is sent to Apple to find shows, together with your App Store country.
+- **Podcasts** play from each show's own public feed and audio files, hosted by the show or its podcast host.
+- **Classic books** come from LibriVox (librivox.org), a volunteer project of public-domain recordings.
+- **Radio** plays from each station's own public stream.
+
+These services see an ordinary request from your device (as any website would, including your IP address). I don't send them anything about you, and they are not told it comes from Sound Machine beyond a normal app request. Your searches, the shows you play and where you stopped listening are stored only on your device.
 
 ## Anonymous usage counts (optional)
 
@@ -35,7 +46,7 @@ Sound Machine Plus is sold through Apple’s App Store. Payments, subscriptions 
 
 ## Third parties
 
-Sound Machine contains no advertising or tracking code. The only outside service it uses is TelemetryDeck, for the optional anonymous counts described above. I do not sell or share any information.
+Sound Machine contains no advertising or tracking code. Apart from the podcast, book and radio sources described above (which you choose to play), the only outside service it uses is TelemetryDeck, for the optional anonymous counts described above. I do not sell or share any information.
 
 ## Children
 
