@@ -1,16 +1,16 @@
-# Radio Alarm privacy policy
+# Dawnwave privacy policy
 
 *Last updated: 1 January 2027*
 
-Radio Alarm (Dawnwave on the App Store) is made by an independent developer. It has no accounts and no ads, and nothing it collects is used for advertising or sold.
+Dawnwave (formerly Radio Alarm) is made by an independent developer. It has no accounts and no ads, and nothing it collects is used for advertising or sold.
 
 ## What the app collects
 
-**No personal data.** Radio Alarm has no account and no advertising, and never asks for your name or email. Your alarms, favourite stations and settings stay on your iPhone. If you leave the optional “Share anonymous usage stats” setting on, the app sends simple anonymous counts (see below).
+**No personal data.** Dawnwave has no account and no advertising, and never asks for your name or email. Your alarms, favourite stations and settings stay on your iPhone. If you leave the optional “Share anonymous usage stats” setting on, the app sends simple anonymous counts (see below).
 
 ## Anonymous usage counts
 
-Radio Alarm sends simple counts of how the app is used, so I can see what helps and where alarms go wrong. For example: an alarm was saved or snoozed; the radio started after an alarm and how long it took; which of the app's listed stations played (its name in the app's list, genre and country), for roughly how long, and whether a backup stream or the built-in wake-up sound was needed; how many wake-ups the free version has used; what opened the Plus screen and whether a purchase went through; which Explore choices were made (home country, language, sunrise). Each count also carries the app version, the iPhone's region and language settings and whether Plus is active.
+Dawnwave sends simple counts of how the app is used, so I can see what helps and where alarms go wrong. For example: an alarm was saved or snoozed; the radio started after an alarm and how long it took; which of the app's listed stations played (its name in the app's list, genre and country), for roughly how long, and whether a backup stream or the built-in wake-up sound was needed; how many wake-ups the free version has used; what opened the Plus screen and whether a purchase went through; which Explore choices were made (home country, language, sunrise). Each count also carries the app version, the iPhone's region and language settings and whether Plus is active.
 
 - The counts carry a random number created on your iPhone, scrambled (hashed) before it is sent, instead of anything that identifies you. No name, email, Apple Account, advertising identifier or precise location is sent.
 - The counts are processed by TelemetryDeck GmbH (Germany), a privacy-focused analytics service, and are never used for advertising or combined with data from other companies.
@@ -27,7 +27,7 @@ Radio Alarm sends simple counts of how the app is used, so I can see what helps 
 
 ## Children
 
-Radio Alarm is not directed at children and collects no personal data from anyone.
+Dawnwave is not directed at children and collects no personal data from anyone.
 
 ## Contact
 
