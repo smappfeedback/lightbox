@@ -1,4 +1,4 @@
-# Radio Alarm support
+# Dawnwave support (formerly Radio Alarm)
 
 Email **smappfeedback@gmail.com**, or tap **More › Tell me** in the app (it adds your app version and recent alarm log, which helps me fix things fast). I read every message and reply myself.
 
@@ -16,8 +16,13 @@ The app tries a backup stream and then a built-in track, so you're always woken.
 **I'm in the UK and can't find a station from another country.**
 UK law only allows UK-licensed stations to be offered to listeners in the UK, so the app shows UK stations there.
 
-**How do I cancel Radio Alarm Plus?**
-Settings › your name › Subscriptions › Radio Alarm.
+**How do I cancel Dawnwave Plus?**
+Settings › your name › Subscriptions › Dawnwave.
 
 **I subscribed to the old Radio Alarm.**
-You keep Radio Alarm Plus at your original price. If it doesn't show, tap More › Restore purchases.
+You keep Plus at your original price. If it doesn't show, tap More › Restore purchases.
+
+
+## Radio stations
+
+Are you a station owner and want your station changed or removed from the app? Email smappfeedback@gmail.com and it will be done promptly.
